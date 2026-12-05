@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Habib AlMawali, Middleware & Integration Team Lead, Software Architect and Voiceover Artist" width="100%">
+<img src="assets/banner.svg" alt="Habib AlMawali, Middleware Team Lead, Software Architect and Voiceover Artist" width="100%">
 
 **English** · [العربية](README.ar.md)
 
-[![Website](https://img.shields.io/badge/Website-al--mawali.com-1a6db5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://al-mawali.com)
+[![Website](https://img.shields.io/badge/Website-habib.al--mawali.com-1a6db5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://habib.al-mawali.com)
 [![Tools](https://img.shields.io/badge/Tools-12%20free%20utilities-ff9a3c?style=for-the-badge&logo=hammer&logoColor=white)](https://tools.al-mawali.com)
 [![Instagram](https://img.shields.io/badge/Instagram-@Habib.Voice-dd2a7b?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/Habib.Voice)
 
@@ -12,7 +12,7 @@
 
 ## 👋 Hello, I'm Habib
 
-I connect systems, build useful software and lend my voice to stories. By day I lead a **middleware and application integration** team (messaging, B2B and secure file transfer). Outside work I build **Android apps** and **web tools**, and I record **voiceovers**. Different crafts, same goal: clear communication.
+I connect systems, build useful software and lend my voice to stories. By day I lead a **middleware** team (messaging, B2B and secure file transfer). Outside work I build **Android apps** and **web tools**, and I record **voiceovers**. Different crafts, same goal: clear communication.
 
 ## 🧭 What I do
 
@@ -33,6 +33,7 @@ I connect systems, build useful software and lend my voice to stories. By day I 
 |---|---|---|
 | 🗣️ | **[Harjah](https://harjah.al-mawali.com)** | Arabic app that teaches Omani dialects. |
 | ⚽ | **[Sakka Mini](https://sakkam.al-mawali.com)** | Set up and share your football team formation and player positions. |
+| 🎲 | **[Yalla Roll](https://yallaroll.al-mawali.com/)** | Game night, sorted. Dice, coin, wheel, rock paper scissors and party packs, in English or Arabic, online or off. |
 
 ## 🧰 Tools
 
@@ -73,8 +74,9 @@ Decouple with queues, keep flows small and observable, and make every hop easy t
 ## 🗒️ Changelog
 
 <details>
-<summary><b>Latest: v1.1.1 on the website</b></summary>
+<summary><b>Latest: v1.2.0 on the website</b></summary>
 
+- **1.2.0**: added Yalla Roll, job title is now Middleware Team Lead, fixed page widening on phones.
 - **1.1.1**: "Back to top" now scrolls all the way up.
 - **1.1.0**: new logo, Sakka Mini is live, dark theme by default, Arabic name corrected.
 - **1.0.0**: first release with Arabic and English, dark and light themes, apps, tools and voice sections.
